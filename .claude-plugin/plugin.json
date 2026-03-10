@@ -1,0 +1,22 @@
+{
+  "name": "claude-tx",
+  "description": "Nested transactional work sessions for Claude Code agents — goals, budgets, rollback, progressive disclosure summaries",
+  "version": "0.1.0",
+  "author": {
+    "name": "Thomas Quick",
+    "email": "tquick@wastelandwares.com"
+  },
+  "homepage": "https://github.com/WastelandWares/claude-tx",
+  "repository": "https://github.com/WastelandWares/claude-tx",
+  "license": "MIT",
+  "keywords": [
+    "transactions",
+    "agents",
+    "rollback",
+    "worktree",
+    "budget",
+    "progressive-disclosure",
+    "observability",
+    "audit"
+  ]
+}
